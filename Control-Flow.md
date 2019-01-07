@@ -1,0 +1,23 @@
+[制御構文 / Control Flow](https://docs.swift.org/swift-book/LanguageGuide/ControlFlow.html)
+ - for-inループ / For-In Loops
+ - whileループ / While Loops
+   - while文 / While
+   - repeat-while文 / Repeat-While
+ - 条件文 / Conditional Statements
+   - if文 / If
+   - switch文 / Switch
+     - 暗黙的なfallthroughはない /  No Implicit Fallthrough
+     - 区間によるパターンマッチ / Interval Matching
+     - タプル / Tuples
+     - バリューバインディングパターン / Value Bindings
+     - where / Where
+     - ケースの合成 / Compound Cases
+ - フロー制御文 / Control Transfer Statements
+   - continue / Continue
+   - break / Break
+     - ループ文でのbreak / Break in a Loop Statement
+     - switch文でのbreak / Break in a Switch Statement
+   - fallthrough / Fallthrough
+   - label文 / Labeled Statements
+ - 早期リターン / Early Exit
+ - APIの利用可否をチェックする / Checking API Availability
