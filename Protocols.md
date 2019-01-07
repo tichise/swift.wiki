@@ -1,0 +1,22 @@
+## [プロトコル / Protocols](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html)
+ - プロトコルの構文 / Protocol Syntax
+ - プロトコルの制約 / Property Requirements
+ - メソッドの制約 / Method Requirements
+ - mutatingメソッドの制約 / Mutating Method Requirements
+ - イニシャライザの制約 / Initializer Requirements
+   - プロトコルのイニシャライザ制約のクラス実装 / Class Implementations of Protocol Initializer Requirements
+   - 失敗可能イニシャライザの制約 / Failable Initializer Requirements
+ - プロトコルを型として扱う / Protocols as Types
+ - デリゲートデザインパターン / Delegation
+ - エクステンションによるプロトコルへの準拠 / Adding Protocol Conformance with an Extension
+   - 条件付きプロトコル準拠 / Conditionally Conforming to a Protocol
+   - エクステンションによるプロトコル準拠の宣言 / Declaring Protocol Adoption with an Extension
+ - プロトコル型のコレクション / Collections of Protocol Types
+ - プロトコル継承 / Protocol Inheritance
+ - クラス専用プロトコル / Class-Only Protocols
+ - プロトコルコンポジション / Protocol Composition
+ - プロトコル準拠のチェック / Checking for Protocol Conformance
+ - オプショナルなプロトコル制約 / Optional Protocol Requirements
+ - プロトコルエクステンション / Protocol Extensions
+   - デフォルト実装を与える / Providing Default Implementations
+   - プロトコルエクステンションに条件を付与する / Adding Constraints to Protocol Extensions
