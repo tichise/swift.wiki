@@ -1,0 +1,29 @@
+[初期化 / Initialization](https://docs.swift.org/swift-book/LanguageGuide/Initialization.html)
+ - ストアドプロパティの初期値の設定 / Setting Initial Values for Stored Properties
+   - イニシャライザ / Initializers
+   - プロパティのデフォルト値 / Default Property Values
+ - イニシャライザのカスタマイズ / Customizing Initialization
+   - 初期化パラメータ / Initialization Parameters
+   - パラメータ名と引数ラベル / Parameter Names and Argument Labels
+   - 引数ラベルなしの初期化パラメータ / Initializer Parameters Without Argument Labels
+   - オプショナルのプロパティ型 / Optional Property Types
+   - 初期化中の定数プロパティの代入 / Assigning Constant Properties During Initialization
+ - デフォルトイニシャライザ / Default Initializers
+   - 構造体のメンバーワイズイニシャライザ / Memberwise Initializers for Structure Types
+ - 値型の初期化の委譲 / Initializer Delegation for Value Types
+ - クラスの継承と初期化 / Class Inheritance and Initialization
+   - 指定イニシャライザとコンビニエンスイニシャライザ / Designated Initializers and Convenience Initializers
+   - 指定イニシャライザとコンビニエンスイニシャライザの構文 / Syntax for Designated and Convenience Initializers
+   - クラス型のイニシャライザの委譲 / Initializer Delegation for Class Types
+   - 2段階初期化 / Two-Phase Initialization
+   - イニシャライザの継承とオーバーライド / Initializer Inheritance and Overriding
+   - 自動的なイニシャライザの継承 / Automatic Initializer Inheritance
+   - 指定イニシャライザとコンビニエンスイニシャライザの実装例 / Designated and Convenience Initializers in Action
+ - 失敗可能イニシャライザ / Failable Initializers
+   - 列挙型の失敗可能イニシャライザ / Failable Initializers for Enumerations
+   - ローバリューを持つ列挙型の失敗可能イニシャライザ / Failable Initializers for Enumerations with Raw Values
+   - 失敗可能イニシャライザの伝播 / Propagation of Initialization Failure
+   - 失敗可能イニシャライザのオーバーライド / Overriding a Failable Initializer
+   - init!の失敗可能イニシャライザ / The init! Failable Initializer
+ - 必須イニシャライザ / Required Initializers
+ - クロージャや関数を用いたプロパティのデフォルト値の設定 / Setting a Default Property Value with a Closure or Function
