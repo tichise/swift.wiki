@@ -1,0 +1,12 @@
+## [自動参照カウント / Automatic Reference Counting](https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html)
+ - ARCはどのように働くか / How ARC Works
+ - ARCの実装例 / ARC in Action
+ - クラスインスタンス間の循環強参照 / Strong Reference Cycles Between Class Instances
+ - クラスインスタンス間の循環強参照を解決する / Resolving Strong Reference Cycles Between Class Instances
+   - 弱参照 / Weak References
+   - unowend参照 / Unowned References
+   - unowend参照とIUOプロパティ / Unowned References and Implicitly Unwrapped Optional Properties
+ - クロージャの循環強参照 / Strong Reference Cycles for Closures
+ - クロージャの循環強参照を解決する / Resolving Strong Reference Cycles for Closures
+   - キャプチャリストの定義 / Defining a Capture List
+   - 弱参照とunowend参照 / Weak and Unowned References
