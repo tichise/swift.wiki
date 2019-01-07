@@ -1,0 +1,27 @@
+## [アクセス制御 / Access Control](https://docs.swift.org/swift-book/LanguageGuide/AccessControl.html)
+ - モジュールとソースファイル / Modules and Source Files
+ - アクセスレベル / Access Levels
+   - アクセスレベルの原則 / Guiding Principle of Access Levels
+   - デフォルトのアクセスレベル / Default Access Levels
+   - 1つのターゲットを持つアプリのためのアクセスレベル / Access Levels for Single-Target Apps
+   - フレームワークのためのアクセスレベル / Access Levels for Frameworks
+   - ユニットテストターゲットのためのアクセスレベル / Access Levels for Unit Test Targets
+ - アクセス制御構文 / Access Control Syntax
+ - 独自型を定義したときのアクセスレベル / Custom Types
+   - タプル型 / Tuple Types
+   - 関数型 / Function Types
+   - 列挙型 / Enumeration Types
+   - ネストした型 / Nested Types
+ - サブクラス化 / Subclassing
+ - 定数、変数、プロパティ、soeji / Constants, Variables, Properties, and Subscripts
+   - ゲッターとセッター / Getters and Setters
+ - イニシャライザ / Initializers
+   - デフォルトイニシャライザ / Default Initializers
+   - 構造体のデフォルトのメンバーワイズイニシャライザ / Default Memberwise Initializers for Structure Types
+ - プロトコル / Protocols
+   - プロトコル継承 / Protocol Inheritance
+   - プロトコル準拠 / Protocol Conformance
+ - エクステンション / Extensions
+   - エクステンション内のプライベート変数 / Private Members in Extensions
+ - ジェネリクス / Generics
+ - 型エイリアス / Type Aliases
