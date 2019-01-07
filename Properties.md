@@ -1,0 +1,13 @@
+[プロパティ / Properties](https://docs.swift.org/swift-book/LanguageGuide/Properties.html)
+ - ストアドプロパティ / Stored Properties
+   - 構造体インスタンスのストアドプロパティ / Stored Properties of Constant Structure Instances
+   - lazyストアドプロパティ / Lazy Stored Properties
+   - ストアドプロパティとインスタンス変数 / Stored Properties and Instance Variables
+ - コンピューテッドプロパティ / Computed Properties
+   - セッター定義での簡略表記 / Shorthand Setter Declaration
+   - 読み取り専用コンピューテッドプロパティ / Read-Only Computed Properties
+ - プロパティオブザーバー / Property Observers
+ - グローバル変数とローカル変数 / Global and Local Variables
+ - 型プロパティ / Type Properties
+   - 型プロパティの構文 / Type Property Syntax
+   - 型プロパティの参照と代入 / Querying and Setting Type Properties
