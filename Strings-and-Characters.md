@@ -1,0 +1,25 @@
+[Strings and Characters](https://docs.swift.org/swift-book/LanguageGuide/StringsAndCharacters.html)
+ - 文字列リテラル / String Literals
+   - 複数行の文字列リテラル / Multiline String Literals
+   - 文字列リテラル内の特殊文字 / Special Characters in String Literals
+ - 空文字での初期化 / Initializing an Empty String
+ - 文字列の変更可否 / String Mutability
+ - 文字列は値型 / Strings Are Value Types
+ - 文字を扱う / Working with Characters
+ - 文字列と文字の連結 / Concatenating Strings and Characters
+ - 文字列の補間 / String Interpolation
+ - ユニコード / Unicode
+   - Unicodeスカラ値 / Unicode Scalar Values
+   - 拡張書記素クラスタ / Extended Grapheme Clusters
+ - 文字数を数える / Counting Characters
+ - 文字列のアクセスと変更 / Accessing and Modifying a String
+   - 文字列のインデックス / String Indices
+   - 挿入と削除 / Inserting and Removing
+ - 部分文字列 / Substrings
+ - 文字列の比較 / Comparing Strings
+   - 文字列と文字の同一性 / String and Character Equality
+   - 接頭辞と接尾辞の同一性 / Prefix and Suffix Equality
+ - 文字列のユニコード表現 / Unicode Representations of Strings
+   - UTF-8表現 / UTF-8 Representation
+   - UTF-16表現 / UTF-16 Representation
+   - ユニコードのスカラ表現 / Unicode Scalar Representation
