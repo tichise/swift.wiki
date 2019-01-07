@@ -1,0 +1,13 @@
+[クロージャ / Closures](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)
+ - クロージャ式 / Closure Expressions
+   - ソート関数 / The Sorted Method
+   - クロージャ式の構文 / Closure Expression Syntax
+   - コンテキストからの型推論 / Inferring Type From Context
+   - 1つの式を持つクロージャの暗黙的な戻り値 / Implicit Returns from Single-Expression Closures
+   - 簡略引数名 / Shorthand Argument Names
+   - 演算子関数 / Operator Methods
+ - トレイリングクロージャ / Trailing Closures
+ - 値のキャプチャ / Capturing Values
+ - クロージャは参照型 / Closures Are Reference Types
+ - クロージャのエスケープ / Escaping Closures
+ - autoclosure属性 / Autoclosures
