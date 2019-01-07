@@ -1,0 +1,19 @@
+[関数 / Functions](https://docs.swift.org/swift-book/LanguageGuide/Functions.html)
+ - 関数の定義と呼び出し / Defining and Calling Functions
+ - 関数の引数と戻り値 / Function Parameters and Return Values
+   - 引数なしの関数 / Functions Without Parameters
+   - 複数の引数ありの関数 / Functions With Multiple Parameters
+   - 戻り値なしの関数 / Functions Without Return Values
+   - 複数の戻り値ありの関数 / Functions with Multiple Return Values
+     - オプショナルのタプル型の戻り値 / Optional Tuple Return Types
+ - 関数の引数ラベルとパラメータ名 / Function Argument Labels and Parameter Names
+   - 引数ラベルの指定 / Specifying Argument Labels
+   - 引数ラベルの省略 / Omitting Argument Labels
+   - 引数のデフォルト値 / Default Parameter Values
+   - 可変長引数 / Variadic Parameters
+   - inout引数 / In-Out Parameters
+ - 関数型 / Function Types
+   - 関数型を利用する / Using Function Types
+   - 引数の型としての関数型 / Function Types as Parameter Types
+   - 戻り値の型としての関数型 / Function Types as Return Types
+ - 関数のネスト / Nested Functions
