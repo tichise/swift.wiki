@@ -1,0 +1,30 @@
+[基本 / The Basics](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html)
+ - 定数と変数 / Constants and Variables
+   - 定数と変数の定義 / Declaring Constants and Variables
+   - 型アノテーション / Type Annotations
+   - 定数と変数の命名 / Naming Constants and Variables
+   - 定数と変数の出力 / Printing Constants and Variables
+ - コメント / Comments
+ - セミコロン / Semicolons
+ - 整数型 / Integers
+   - 整数型の上限と下限 / Integer Bounds
+   - Int型 / Int
+   - UInt型 / UInt
+ - 浮動小数点型 / Floating-Point Numbers
+ - 型安全と型推論 / Type Safety and Type Inference
+ - 数値リテラル / Numeric Literals
+ - 数値の型変換 / Numeric Type Conversion
+   - 整数型の変換 / Integer Conversion
+   - 整数型と浮動小数点型の変換 / Integer and Floating-Point Conversion
+ - 型エイリアス / Type Aliases
+ - Bool型 / Booleans
+ - タプル型 / Tuples
+ - オプショナル型 / Optionals
+   - nil / nil
+   - if文と強制アンラップ / If Statements and Forced Unwrapping
+   - オプショナルバインディング / Optional Binding
+   - 暗黙的アンラップ型 / Implicitly Unwrapped Optionals
+ - エラーハンドリング / Error Handling
+ - アサーションと前提条件 / Assertions and Preconditions
+   - アサーションによるデバッグ / Debugging with Assertions
+   - 前提条件の強調 / Enforcing Preconditions
