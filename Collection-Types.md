@@ -1,0 +1,26 @@
+[コレクション型 / Collection Types](https://docs.swift.org/swift-book/LanguageGuide/CollectionTypes.html)
+ - コレクション型の変更可否 / Mutability of Collections
+ - 配列型 / Arrays
+   - 配列型の糖衣構文 / Array Type Shorthand Syntax
+   - 空配列の生成 / Creating an Empty Array
+   - デフォルト値を持つ配列の生成 / Creating an Array with a Default Value
+   - 二つの配列を連結することによる配列の生成 / Creating an Array by Adding Two Arrays Together
+   - 配列リテラルによる配列の生成 / Creating an Array with an Array Literal
+   - 配列へのアクセスと変更 / Accessing and Modifying an Array
+   - 配列のイテレート / Iterating Over an Array
+ - 集合型 / Sets
+   - 集合型のハッシュ値 / Hash Values for Set Types
+   - 集合型の構文 / Set Type Syntax
+   - 空集合の生成と初期化 / Creating and Initializing an Empty Set
+   - 配列リテラルによる集合の初期化 / Creating a Set with an Array Literal
+   - 集合へのアクセスと変更 / Accessing and Modifying a Set
+   - 集合のイテレート / Iterating Over a Set
+ - 集合演算の実行 / Performing Set Operations
+   - 基本的な集合の演算 / Fundamental Set Operations
+   - 集合の要素と同一性 / Set Membership and Equality
+ - 辞書型 / Dictionaries
+   - 辞書型の糖衣構文 / Dictionary Type Shorthand Syntax
+   - 空辞書の生成 / Creating an Empty Dictionary
+   - 辞書リテラルによる辞書の生成 / Creating a Dictionary with a Dictionary Literal
+   - 辞書へのアクセスと変更 / Accessing and Modifying a Dictionary
+   - 辞書のイテレート / Iterating Over a Dictionary
