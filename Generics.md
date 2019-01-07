@@ -1,3 +1,5 @@
+- [Generics — The Swift Programming Language (Swift 4.2)](https://docs.swift.org/swift-book/LanguageGuide/Generics.html)
+
 ### Generics 仮型引数にEnumを渡して、複数protocol制約を付与する方法
 ```
 enum TextType: String, CaseIterable {
