@@ -1,0 +1,18 @@
+## [応用的な演算子 / Advanced Operators](https://docs.swift.org/swift-book/LanguageGuide/AdvancedOperators.html)
+ - ビット演算子 / Bitwise Operators
+   - ビットNOT演算子 / Bitwise NOT Operator
+   - ビットAND演算子 /Bitwise AND Operator
+   - ビットOR演算子 /Bitwise OR Operator
+   - ビットXOR演算子 /Bitwise XOR Operator
+   - ビットシフト演算子 / Bitwise Left and Right Shift Operators
+     - 符号なし整数型のシフト演算の動作 / Shifting Behavior for Unsigned Integers
+     - 符号あり整数型のシフト演算の動作 / Shifting Behavior for Signed Integers
+ - オーバーフロー演算子 / Overflow Operators
+   - 値のオーバーフロー / Value Overflow
+ - 優先順位と結合性 / Precedence and Associativity
+ - 演算子メソッド / Operator Methods
+   - 前置演算子と後置演算子 / Prefix and Postfix Operators
+   - 複合代入演算子 / Compound Assignment Operators
+   - 等価演算子 / Equivalence Operators
+ - カスタム演算子 / Custom Operators
+   - カスタム中置演算子の優先順位 / Precedence for Custom Infix Operators
