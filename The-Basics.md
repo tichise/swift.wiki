@@ -1,4 +1,4 @@
-[基本 / The Basics](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html)
+## [基本 / The Basics](https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html)
  - 定数と変数 / Constants and Variables
    - 定数と変数の定義 / Declaring Constants and Variables
    - 型アノテーション / Type Annotations
