@@ -1,0 +1,21 @@
+[基本的な演算子 / Basic Operators](https://docs.swift.org/swift-book/LanguageGuide/BasicOperators.html)
+ - 用語 / Terminology
+ - 代入演算子 / Assignment Operator
+ - 算術演算子 / Arithmetic Operators
+   - 剰余演算子 / Remainder Operator
+   - 単項マイナス演算子 / Unary Minus Operator
+   - 単項プラス演算子 / Unary Plus Operator
+ - 複合代入演算子 / Compound Assignment Operators
+ - 比較演算子 / Comparison Operators
+ - 三項演算子 / Ternary Conditional Operator
+ - nil合体演算子 / Nil-Coalescing Operator
+ - 範囲演算子 / Range Operators
+   - 閉区間演算子 / Closed Range Operator
+   - 半開区間演算子 / Half-Open Range Operator
+   - 片側区間演算子 / One-Sided Ranges
+ - 論理演算子 / Logical Operators
+   - 論理NOT演算子 / Logical NOT Operator
+   - 論理AND演算子 / Logical AND Operator
+   - 論理OR演算子 / Logical OR Operator
+   - 論理演算子の結合 / Combining Logical Operators
+   - 明示的な括弧 / Explicit Parentheses
