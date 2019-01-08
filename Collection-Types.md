@@ -1,6 +1,6 @@
 [コレクション型 / Collection Types](https://docs.swift.org/swift-book/LanguageGuide/CollectionTypes.html)
  - コレクション型の変更可否 / Mutability of Collections
- - 配列型 / Arrays
+ - 配列型 / [[Arrays]]
    - 配列型の糖衣構文 / Array Type Shorthand Syntax
    - 空配列の生成 / Creating an Empty Array
    - デフォルト値を持つ配列の生成 / Creating an Array with a Default Value
