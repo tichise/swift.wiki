@@ -1,0 +1,1 @@
+[Completion Handler in Swift 4.2 – Anand Nimje – Medium](https://medium.com/@nimjea/completion-handler-in-swift-4-2-671f12d33178)
