@@ -2,6 +2,11 @@
 - [apple/swift-evolution: This maintains proposals for changes and user-visible enhancements to the Swift Programming Language.](https://github.com/apple/swift-evolution)
 - [Swift by Sundell](https://www.swiftbysundell.com/categories)
 
+### 設計
+ - [[Swift 5.0]]
+ - [[Singlton]]
+ - [[Completion Handler]]
+
 ### 章
  - 基本: [[The Basics]]
  - 基本的な演算子: [[Basic Operators]]
