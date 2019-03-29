@@ -4,7 +4,7 @@
 
 ### 設計
  - [[Swift 5.0]]
- - [[Singlton]]
+ - [[Singleton]]
  - [[Completion Handler]]
 
 ### 章
